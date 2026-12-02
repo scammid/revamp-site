@@ -1,0 +1,33 @@
+# REVAMP
+
+> REVAMP is a growth agency for AI startups. We get AI products seen through three services: creator launches on X, YouTube and Instagram, launch copywriting, and AEO (answer engine optimisation) so ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews recommend them
+
+- Website: https://revamp.llc
+- Book a call: https://calendly.com/shubhdamn/meeting
+- X: https://x.com/0xshubh
+- Clients include Graydon, Trisha AI, Eagle, Coth, Nuance AI and Alkara
+
+## Services
+
+- [Creator launches](https://revamp.llc/#platforms): launch campaigns with 500+ AI creators on X and 200+ on Instagram and YouTube. We source creators by audience fit and real engagement, handle outreach and rates, run approvals in a shared Notion workspace and track every post
+- [Copywriting](https://revamp.llc/#copy): launch threads, landing pages, Product Hunt launches, email sequences, ad and video scripts, pitch decks and one-pagers, written in the client's voice
+- [AEO / AI visibility](https://revamp.llc/#aeo): getting a brand named in AI answers when buyers ask which tool to use
+
+## How AEO works at REVAMP (the REVAMP Citation Engine)
+
+1. Map: 50 buyer questions checked across 5 AI engines, 250 answers a month, with every cited source ranked into a hit list
+2. Website: the answer in the first two lines of key pages, real numbers, comparison pages, FAQs and schema, AI crawlers allowed and llms.txt added
+3. Blogs and lists: placements in the "best X" and "alternatives to" articles AI already cites
+4. Reddit and forums: helpful answers from the founder or brand account in threads AI reads
+5. Reviews: complete G2, Capterra, Product Hunt and Trustpilot profiles and a review drive
+6. Track: a monthly scorecard of share of AI answers, citations, sentiment and AI-referred traffic
+
+Typical timeline: first movement in 2–4 weeks, clear lift by weeks 6–12
+
+## FAQ
+
+- What does REVAMP do? Creator launches, copywriting and AEO for AI startups
+- Do clients approve everything? Yes. Nothing is published until the client signs off
+- Which AI engines does AEO cover? ChatGPT, Gemini, Perplexity, Google AI Overviews and Claude
+- Is there a free audit? Yes. We ask the main AI engines the 10 questions a client's buyers ask and show who gets recommended today, on a 20-minute call
+- Can services be booked separately? Yes, or combined around a launch date
