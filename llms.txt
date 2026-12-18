@@ -5,12 +5,14 @@
 - Website: https://revamp.llc
 - Book a call: https://calendly.com/shubhdamn/meeting
 - X: https://x.com/0xshubh
-- Clients include Graydon, Trisha AI, Eagle, Coth and Alkara
+- Clients include Tilion, Ato AI, Graphon, InstaCloud, Eagle, Graydon, Trisha AI, Coth and Alkara
+- Case studies: InstaCloud (96 creators, 3.72M views, $5.37 CPM, https://revamp.llc/instacloud-case-study.pdf) and Eagle EAGLE-4 launch (5.2M views)
 
 ## Services
 
-- [Creator launches](https://revamp.llc/#platforms): launch campaigns with 500+ AI creators on X and 200+ on Instagram and YouTube. We source creators by audience fit and real engagement, handle outreach and rates, run approvals in a shared Notion workspace and track every post
+- [Creator launches](https://revamp.llc/#creators): launch campaigns with 500+ AI creators on X and 200+ on Instagram and YouTube. We source creators by audience fit and real engagement, handle outreach and rates, run approvals in a shared Notion workspace and track every post
 - [Copywriting](https://revamp.llc/#copy): launch threads, landing pages, Product Hunt launches, email sequences, ad and video scripts, pitch decks and one-pagers, written in the client's voice
+- [Launch videos](https://revamp.llc/): launch films, product demos and founder explainers, such as the Ato AI launch film and the Daletlabs product demo
 - [AEO / AI visibility](https://revamp.llc/#aeo): getting a brand named in AI answers when buyers ask which tool to use
 
 ## How AEO works at REVAMP (the REVAMP Citation Engine)
