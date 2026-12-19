@@ -11,7 +11,8 @@
 <meta property="og:description" content="Launch videos, influencer marketing, copywriting and AEO for AI startups.">
 <meta property="og:url" content="https://revamp.llc/">
 <meta name="theme-color" content="#000000">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23000'/%3E%3Cpath d='M9 23V9h7.5a4.3 4.3 0 0 1 0 8.6H9m7-0.2L22.5 23' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='square'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23000'/%3E%3Cpath d='M6 16h18M17 9l7 7-7 7' fill='none' stroke='%23fff' stroke-width='3.4'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -56,7 +57,9 @@ section{position:relative}
 nav{position:fixed;top:0;left:0;right:0;z-index:30;border-bottom:1px solid transparent;transition:background .3s,border-color .3s,backdrop-filter .3s}
 nav.s{background:rgba(0,0,0,.72);backdrop-filter:blur(12px);border-color:var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
-.logo{font-family:var(--mono);font-weight:500;font-size:15px;letter-spacing:.14em}
+.logo{display:inline-flex;align-items:center;gap:.2em;font-family:"Inter Tight",sans-serif;font-weight:600;font-size:22px;letter-spacing:-.04em;line-height:1;color:#fff}
+.logo .re{color:#6b6b6b}
+.logo svg{width:.9em;height:.56em}
 .links{display:flex;gap:30px;font-size:14px;color:#bdbdbd}
 .links a:hover{color:#fff}
 nav .btn{height:36px;padding:0 14px;font-size:13px}
@@ -259,7 +262,7 @@ footer ul a:hover{text-decoration:underline}
 <body>
 
 <nav id="nav"><div class="wrap">
-  <a class="logo" href="#top">REVAMP</a>
+  <a class="logo" href="#top" aria-label="Revamp home"><span class="re">re</span><svg viewBox="0 0 64 40" aria-hidden="true"><path d="M2 20h54M40 4l18 16-18 16" fill="none" stroke="currentColor" stroke-width="8.5"/></svg><span>vamp</span></a>
   <div class="links"><a href="#services">Services</a><a href="#creators">Creators</a><a href="#process">Process</a><a href="#aeo">AEO</a><a href="#faq">FAQ</a></div>
   <a class="btn w" href="https://calendly.com/shubhdamn/meeting" target="_blank" rel="noopener">Book a call</a>
 </div></nav>
@@ -413,7 +416,7 @@ footer ul a:hover{text-decoration:underline}
 
 <footer>
   <div class="wrap">
-    <div><span class="logo">REVAMP</span><p>Launch videos, influencer marketing, copywriting and AEO for AI startups</p></div>
+    <div><span class="logo" aria-label="Revamp"><span class="re">re</span><svg viewBox="0 0 64 40" aria-hidden="true"><path d="M2 20h54M40 4l18 16-18 16" fill="none" stroke="currentColor" stroke-width="8.5"/></svg><span>vamp</span></span><p>Launch videos, influencer marketing, copywriting and AEO for AI startups</p></div>
     <div><h4>SERVICES</h4><ul><li><a href="#services">Launch videos</a></li><li><a href="#creators">Influencer marketing</a></li><li><a href="#services">Copywriting</a></li><li><a href="#aeo">AEO</a></li></ul></div>
     <div><h4>CONTACT</h4><ul><li><a href="https://calendly.com/shubhdamn/meeting" target="_blank" rel="noopener">Book a call</a></li><li><a href="https://x.com/0xshubh" target="_blank" rel="noopener">X / @0xshubh</a></li></ul></div>
   </div>
